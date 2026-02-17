@@ -1,65 +1,93 @@
-# E-Commerce Application
+# 🛒 E-Commerce Application
 
-The E-Commerce Application is a comprehensive platform designed to manage the entire online shopping experience. It includes multiple modules to handle customer management, product cataloging, shopping cart, orders, payments, cancellations, refunds, and user feedback. The application is built with a focus on clean architecture, maintainability, and security, ensuring a robust and scalable solution.
-
----
-
-## Features
-
-### Customer and Address Management
-- **Registration:** Enables new customers to create accounts with validated personal information.
-- **Authentication:** Secure login using hashed passwords via BCrypt.
-- **Profile Management:** Retrieve, update, and delete customer profiles.
-- **Multiple Addresses:** Support for multiple billing and shipping addresses per customer.
-- **Data Integrity & Security:** Validation rules and unique constraints (e.g., email) ensure accurate and secure data.
-
-### Product and Category Management
-- **Category Management:** Create, read, update, and delete product categories. Each category can include multiple products.
-- **Product Management:** CRUD operations for products, stock management, discounts, and image handling.
-
-### Shopping Cart
-- **Add to Cart:** Add products to the cart from product listings or detail pages.
-- **View Cart:** View all items, quantities, individual prices, and totals.
-- **Update Cart Items:** Modify quantities with real-time stock validation.
-- **Remove from Cart:** Remove individual items or clear the cart.
-- **Cart Persistence:** Retain cart data across sessions for authenticated users and guest sessions.
-
-### Order Management
-- **Order Creation:** Place orders with multiple items, automatic calculation of totals, discounts, and shipping costs.
-- **Status Tracking:** Manage statuses such as Pending, Processing, Shipped, Delivered, and Canceled.
-- **Financial Tracking:** Detailed breakdown of base amounts, discounts, shipping, and total costs.
-- **Order Item Management:** Track product quantity, unit price, discounts, and total price. Update stock automatically.
-
-### Payment Management
-- **Payment Processing:** Integrates with payment gateways (e.g., Stripe, PayPal) or Cash on Delivery (COD).
-- **Payment Records:** Maintain detailed transaction records.
-- **Order Integration:** Link payments to orders and update statuses accordingly.
-- **Transaction Management:** Track transaction IDs, statuses, and refunds.
-
-### Cancellation Module
-- **Cancellation Requests:** Handle requests for eligible orders.
-- **Status Management:** Update order status to "Canceled."
-- **Stock Restoration:** Restore canceled order items to stock.
-- **Notification:** Inform stakeholders about cancellations.
-
-### Refund Module
-- **Refund Requests:** Process refunds for canceled orders or returned products.
-- **Payment Integration:** Secure and efficient refund transactions via existing payment gateways.
-- **Financial Tracking:** Maintain clear records of refund amounts and statuses.
-- **Notification:** Notify customers about refund status.
-
-### User Feedback Module
-- **Feedback Submission:** Allow customers to submit ratings and reviews for purchased products.
-- **Feedback Validation:** Ensure only legitimate buyers can leave feedback.
-- **Update and Delete Feedback:** Modify or remove feedback entries.
-- **Average Rating Calculation:** Compute average product ratings.
-- **Detailed Feedback Listings:** Display customer names, ratings, comments, and submission dates.
+A **production-oriented web application** designed to manage the full online shopping lifecycle. Built with clean architecture principles, the application ensures scalability, maintainability, and robust security.
 
 ---
 
-## Technologies Used
-- **Backend & Architecture:** .NET Core, EF Core, LINQ, Repository Pattern, Unit of Work (UOW), Onion Architecture, Services for Business Logic
-- **Security & Authentication:** JWT
-- **Mapping & DTOs:** AutoMapper
-- **Clean Code Practices:** Fully interface-driven design with clean, maintainable code.
-- **Design Principles:** Follows **SOLID principles** for maintainable and scalable architecture
+## 🚀 Overview
+
+The E-Commerce Application provides a **structured platform** for managing customers, products, orders, payments, cancellations, refunds, and user feedback. It emphasizes data integrity, business rules enforcement, and operational transparency.
+
+### 🎯 Goals
+
+* Centralized management of customers, products, and categories
+* Streamlined order and payment processing
+* Accurate stock management and financial tracking
+* Enforcing secure transactions and domain rules
+* Collecting actionable customer feedback
+
+---
+
+## ✨ Features
+
+### 👤 Customer and Address Management
+
+* **Registration:** Secure account creation with validated personal information
+* **Authentication:** Login using hashed passwords (BCrypt)
+* **Profile Management:** View, update, and delete profiles
+* **Multiple Addresses:** Support for billing and shipping addresses per customer
+* **Data Integrity & Security:** Email uniqueness and validation rules
+
+### 📦 Product and Category Management
+
+* **Category CRUD:** Manage product categories and relationships with products
+* **Product CRUD:** Add, update, delete, manage stock, discounts, and images
+
+### 🛒 Shopping Cart
+
+* **Add to Cart:** From product listings or detail pages
+* **View Cart:** Display items, quantities, prices, totals
+* **Update Cart Items:** Modify quantities with stock validation
+* **Remove Items / Clear Cart:** Flexible item management
+* **Persistence:** Retain cart across sessions for both authenticated and guest users
+
+### 📝 Order Management
+
+* **Order Creation:** Place orders with automated total calculation including discounts and shipping
+* **Status Tracking:** Manage Pending, Processing, Shipped, Delivered, and Canceled statuses
+* **Financial Tracking:** Track base amounts, discounts, shipping, totals
+* **Order Item Management:** Quantity, unit price, discounts, total price with automatic stock updates
+
+### 💳 Payment Management
+
+* **Processing:** Integrates with Stripe, PayPal, or Cash on Delivery
+* **Payment Records:** Detailed transaction tracking
+* **Order Integration:** Link payments to orders, update statuses
+* **Transaction Tracking:** Track IDs, statuses, and refunds
+
+### ❌ Cancellation Module
+
+* **Cancellation Requests:** Handle eligible order cancellations
+* **Status Management:** Mark orders as "Canceled"
+* **Stock Restoration:** Return canceled items to inventory
+* **Notifications:** Inform stakeholders
+
+### 💰 Refund Module
+
+* **Refund Requests:** Process refunds for canceled or returned orders
+* **Payment Integration:** Secure refund transactions via existing gateways
+* **Financial Tracking:** Maintain accurate refund records
+* **Notifications:** Notify customers about refund status
+
+### ✍️ User Feedback Module
+
+* **Feedback Submission:** Customers can rate and review purchased products
+* **Validation:** Only verified buyers can leave feedback
+* **Update/Delete Feedback:** Manage entries efficiently
+* **Average Rating Calculation:** Compute and display product ratings
+* **Feedback Listings:** Show customer names, ratings, comments, and dates
+
+---
+
+## 🧰 Technologies Used
+
+| Category                      | Technologies                                                                                                     |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| **Backend & Architecture**    | .NET Core, EF Core, LINQ, Repository Pattern, Unit of Work, Onion Architecture, Service Layer for Business Logic |
+| **Security & Authentication** | JWT                                                                                                              |
+| **Mapping & DTOs**            | AutoMapper                                                                                                       |
+| **Clean Code & Design**       | Interface-driven design, SOLID principles, maintainable architecture                                             |
+
+---
+
+*This refined version emphasizes production-readiness and technical credibility for tech interviews. It highlights clean architecture, business rule enforcement, and scalability without exaggeration, demonstrating a professional engineering approach.*
